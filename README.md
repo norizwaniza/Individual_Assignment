@@ -21,7 +21,7 @@ This project is an individual lab activity focused on developing a **Real-time C
 * **Authentication Logic:** Integrating Google OAuth and managing the user session state between the frontend and the cloud backend was a complex task.
 
 ### Learning Experience
-* **Full-Stack Integration:** I successfully learned how to connect an Angular 18 frontend with a Supabase backend for real-time data handling.
+* **Full-Stack Integration:** I successfully learned how to connect an Angular frontend with a Supabase backend for real-time data handling.
 * **Modern Web Architecture:** This project helped me understand the use of standalone components in Angular to create a more efficient and organized application.
 * **Version Control:** I have improved my ability to use GitHub for systematic project tracking and maintaining a clear commit history.
 
