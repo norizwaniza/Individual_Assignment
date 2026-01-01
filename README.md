@@ -11,7 +11,6 @@
 ## Project Background
 This project is an individual lab activity focused on developing a **Real-time Chat Application**. It demonstrates the practical implementation of **Angular 20** for the frontend and **Supabase/Firebase** for backend services like authentication and real-time data storage. The main goal is to create a seamless, instant messaging experience for users.
 
----
 
 ## Discussion
 
