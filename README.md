@@ -24,3 +24,8 @@ This project is an individual lab activity focused on developing a **Real-time C
 * **Full-Stack Integration:** I successfully learned how to connect an Angular 18 frontend with a Supabase backend for real-time data handling.
 * **Modern Web Architecture:** This project helped me understand the use of standalone components in Angular to create a more efficient and organized application.
 * **Version Control:** I have improved my ability to use GitHub for systematic project tracking and maintaining a clear commit history.
+
+## Key Features
+* Real-time messaging using Supabase listeners.
+* User authentication.
+* Responsive chat interface.
