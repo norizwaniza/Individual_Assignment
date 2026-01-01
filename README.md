@@ -1,59 +1,26 @@
-# BuildARealtimeChatApp
+# Realtime Chat Application (Angular 20 & Supabase)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.
+## Student Information
+* **Name:** [NOR IZWANIZA BINTI MAZLAN]
+* **Student ID:** [2024282054]
+* **Group:** [CDCS270 3A]
+* **Lecturer Name:** [MUHAMMAD ATIF BIN RAMLAN]
 
-## Development server
+---
 
-To start a local development server, run:
+## Project Background
+This project is an individual lab activity focused on developing a **Real-time Chat Application**. It demonstrates the practical implementation of **Angular 20** for the frontend and **Supabase/Firebase** for backend services like authentication and real-time data storage. The main goal is to create a seamless, instant messaging experience for users.
 
-```bash
-ng serve
-```
+---
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Discussion
 
-## Code scaffolding
+### Challenges Faced
+* **Real-time Synchronization:** One of the main challenges was ensuring messages synced instantly across all users, which required a proper setup of Supabase real-time subscriptions.
+* **Technical Troubleshooting:** I encountered various errors during the installation of libraries and dependencies, requiring extensive debugging through the terminal.
+* **Authentication Logic:** Integrating Google OAuth and managing the user session state between the frontend and the cloud backend was a complex task.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Learning Experience
+* **Full-Stack Integration:** I successfully learned how to connect an Angular 18 frontend with a Supabase backend for real-time data handling.
+* **Modern Web Architecture:** This project helped me understand the use of standalone components in Angular to create a more efficient and organized application.
+* **Version Control:** I have improved my ability to use GitHub for systematic project tracking and maintaining a clear commit history.

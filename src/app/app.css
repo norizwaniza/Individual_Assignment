@@ -1,0 +1,21 @@
+.main-wrapper { min-height: 100vh; display: flex; justify-content: center; align-items: center; background: #fff; font-family: sans-serif; }
+.state-msg { color: #888; font-size: 16px; }
+
+/* Sign in button styling */
+.google-btn { display: flex; align-items: center; gap: 10px; padding: 10px 15px; background: #fff; border: 1px solid #ccc; cursor: pointer; }
+
+/* Chat interface styling */
+.chat-app { width: 90%; max-width: 900px; height: 85vh; display: flex; flex-direction: column; border-top: 1px solid #eee; }
+.chat-navbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #eee; }
+.chat-logo { font-weight: normal; font-size: 24px; margin: 0; }
+.logout-link { background: #6c757d; color: white; border: none; padding: 6px 14px; border-radius: 4px; cursor: pointer; }
+
+.chat-window { flex: 1; overflow-y: auto; padding: 20px 0; }
+.message-bubble { display: flex; gap: 15px; margin-bottom: 20px; padding: 15px; border: 1px solid #f0f0f0; background: #fafafa; border-radius: 5px; }
+.avatar-circle { width: 45px; height: 45px; background: #000; border-radius: 50%; flex-shrink: 0; }
+.user-id { font-weight: bold; font-size: 14px; color: #555; }
+.user-text { margin: 5px 0 0; color: #333; font-size: 14px; line-height: 1.5; }
+
+.chat-footer { display: flex; border: 1px solid #ddd; border-radius: 4px; margin-top: 10px; }
+.chat-footer input { flex: 1; border: none; padding: 12px; outline: none; }
+.send-action { background: #007bff; color: white; border: none; padding: 0 25px; cursor: pointer; }
